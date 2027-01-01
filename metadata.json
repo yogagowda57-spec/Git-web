@@ -1,0 +1,8 @@
+{
+  "name": "Remix git-and-github-learning-portal",
+  "description": "Imported from GitHub: yashasgowdaav20070505-learn/git-and-github-learning-portal",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

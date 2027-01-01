@@ -1,0 +1,229 @@
+/* GitMaster Semantic Theme Token System
+   Theme 1 (Strict Default): editorial-cream
+   Theme 2 (Optional): charcoal-sand
+*/
+
+:root,
+:root[data-theme="editorial-cream"] {
+  --bg-canvas: #F3EEE3;
+  --bg-elevated: #FAF7F0;
+  --bg-muted: #E6DFD1;
+  --text-primary: #111111;
+  --text-muted: #524E48;
+  --border-primary: #111111;
+  --shadow-offset: #111111;
+  --accent-primary: #D9541E;
+  --accent-primary-hover: #BF4615;
+  --accent-contrast: #F3EEE3;
+
+  --terminal-bg: #111111;
+  --terminal-text: #F3EEE3;
+  --terminal-accent: #D9541E;
+  --committed-bg: #1E6F50;
+  --committed-text: #FAF7F0;
+}
+
+:root[data-theme="charcoal-sand"] {
+  --bg-canvas: #1E1E1C;
+  --bg-elevated: #282825;
+  --bg-muted: #33332F;
+  --text-primary: #D8CBB3;
+  --text-muted: #A89D89;
+  --border-primary: #D8CBB3;
+  --shadow-offset: #0F0F0E;
+  --accent-primary: #2C75FF;
+  --accent-primary-hover: #1D63E8;
+  --accent-contrast: #FFFFFF;
+
+  --terminal-bg: #141413;
+  --terminal-text: #D8CBB3;
+  --terminal-accent: #2C75FF;
+  --committed-bg: #1E6F50;
+  --committed-text: #FFFFFF;
+}
+
+/* Fixed swatch dots for ProfileThemeSelector previews (independent of active theme) */
+.theme-swatch-cream-bg {
+  background-color: #F3EEE3;
+}
+.theme-swatch-cream-ink {
+  background-color: #111111;
+}
+.theme-swatch-cream-accent {
+  background-color: #D9541E;
+}
+.theme-swatch-charcoal-bg {
+  background-color: #1E1E1C;
+}
+.theme-swatch-charcoal-sand {
+  background-color: #D8CBB3;
+}
+.theme-swatch-charcoal-accent {
+  background-color: #2C75FF;
+}
+
+/* Instant Semantic Utility Overrides when Charcoal & Electric Blue is Active */
+[data-theme="charcoal-sand"] .bg-\[\#F3EEE3\] {
+  background-color: var(--bg-canvas);
+}
+
+[data-theme="charcoal-sand"] .bg-\[\#FAF7F0\] {
+  background-color: var(--bg-elevated);
+}
+
+[data-theme="charcoal-sand"] .bg-\[\#E6DFD1\] {
+  background-color: var(--bg-muted);
+}
+
+[data-theme="charcoal-sand"] .bg-\[\#E6DFD1\]\/60,
+[data-theme="charcoal-sand"] .bg-\[\#E6DFD1\]\/65,
+[data-theme="charcoal-sand"] .bg-\[\#E6DFD1\]\/70 {
+  background-color: rgba(51, 51, 47, 0.75);
+}
+
+[data-theme="charcoal-sand"] .bg-\[\#111111\] {
+  background-color: var(--terminal-bg);
+}
+
+[data-theme="charcoal-sand"] .bg-\[\#111111\]\/80 {
+  background-color: rgba(15, 15, 14, 0.85);
+}
+
+[data-theme="charcoal-sand"] .bg-\[\#111111\]\/50 {
+  background-color: rgba(15, 15, 14, 0.65);
+}
+
+[data-theme="charcoal-sand"] .text-\[\#111111\] {
+  color: var(--text-primary);
+}
+
+[data-theme="charcoal-sand"] .text-\[\#524E48\] {
+  color: var(--text-muted);
+}
+
+[data-theme="charcoal-sand"] .text-\[\#F3EEE3\] {
+  color: var(--terminal-text);
+}
+
+[data-theme="charcoal-sand"] .text-\[\#F3EEE3\]\/70,
+[data-theme="charcoal-sand"] .text-\[\#F3EEE3\]\/75,
+[data-theme="charcoal-sand"] .text-\[\#F3EEE3\]\/80 {
+  color: rgba(216, 203, 179, 0.78);
+}
+
+[data-theme="charcoal-sand"] .text-\[\#FAF7F0\] {
+  color: var(--accent-contrast);
+}
+
+[data-theme="charcoal-sand"] .text-\[\#FAF7F0\]\/85,
+[data-theme="charcoal-sand"] .text-\[\#FAF7F0\]\/90 {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+[data-theme="charcoal-sand"] .border-\[\#111111\] {
+  border-color: var(--border-primary);
+}
+
+[data-theme="charcoal-sand"] .border-r-2.border-\[\#111111\],
+[data-theme="charcoal-sand"] .border-b-2.border-\[\#111111\],
+[data-theme="charcoal-sand"] .border-t-2.border-\[\#111111\],
+[data-theme="charcoal-sand"] .border-l-2.border-\[\#111111\] {
+  border-color: var(--border-primary);
+}
+
+[data-theme="charcoal-sand"] .border-\[\#111111\]\/15,
+[data-theme="charcoal-sand"] .border-\[\#111111\]\/20,
+[data-theme="charcoal-sand"] .border-\[\#111111\]\/30,
+[data-theme="charcoal-sand"] .border-\[\#111111\]\/40 {
+  border-color: rgba(216, 203, 179, 0.25);
+}
+
+[data-theme="charcoal-sand"] .bg-\[\#D9541E\] {
+  background-color: var(--accent-primary);
+}
+
+[data-theme="charcoal-sand"] .hover\:bg-\[\#BF4615\]:hover,
+[data-theme="charcoal-sand"] .hover\:bg-\[\#D9541E\]:hover {
+  background-color: var(--accent-primary-hover);
+}
+
+[data-theme="charcoal-sand"] .hover\:text-\[\#FAF7F0\]:hover {
+  color: var(--accent-contrast);
+}
+
+[data-theme="charcoal-sand"] .text-\[\#D9541E\] {
+  color: var(--accent-primary);
+}
+
+[data-theme="charcoal-sand"] .border-\[\#D9541E\] {
+  border-color: var(--accent-primary);
+}
+
+[data-theme="charcoal-sand"] .fill-\[\#D9541E\] {
+  fill: var(--accent-primary);
+}
+
+[data-theme="charcoal-sand"] .decoration-\[\#D9541E\] {
+  text-decoration-color: var(--accent-primary);
+}
+
+[data-theme="charcoal-sand"] .hover\:text-\[\#111111\]:hover {
+  color: var(--text-primary);
+}
+
+[data-theme="charcoal-sand"] .hover\:bg-\[\#E6DFD1\]:hover {
+  background-color: var(--bg-muted);
+}
+
+[data-theme="charcoal-sand"] .hover\:bg-\[\#FAF7F0\]:hover {
+  background-color: var(--bg-elevated);
+}
+
+[data-theme="charcoal-sand"] .hover\:bg-\[\#F3EEE3\]:hover {
+  background-color: var(--bg-canvas);
+}
+
+[data-theme="charcoal-sand"] .shadow-\[2px_2px_0px_\#111111\] {
+  box-shadow: 2px 2px 0px var(--shadow-offset);
+}
+
+[data-theme="charcoal-sand"] .shadow-\[3px_3px_0px_\#111111\] {
+  box-shadow: 3px 3px 0px var(--shadow-offset);
+}
+
+[data-theme="charcoal-sand"] .shadow-\[4px_4px_0px_\#111111\] {
+  box-shadow: 4px 4px 0px var(--shadow-offset);
+}
+
+[data-theme="charcoal-sand"] .shadow-\[6px_6px_0px_\#111111\] {
+  box-shadow: 6px 6px 0px var(--shadow-offset);
+}
+
+/* Inner Terminal Readability in Charcoal-Sand Mode */
+[data-theme="charcoal-sand"] #terminal-container .bg-\[\#111111\] {
+  background-color: var(--terminal-bg);
+  color: var(--terminal-text);
+}
+
+[data-theme="charcoal-sand"] #terminal-container .text-\[\#D9541E\] {
+  color: var(--terminal-accent);
+}
+
+[data-theme="charcoal-sand"] #terminal-container .caret-\[\#D9541E\] {
+  caret-color: var(--terminal-accent);
+}
+
+[data-theme="charcoal-sand"] #terminal-container .bg-\[\#222222\] {
+  background-color: #242422;
+  border-color: rgba(216, 203, 179, 0.35);
+  color: var(--terminal-text);
+}
+
+[data-theme="charcoal-sand"] .ring-\[\#D9541E\] {
+  --tw-ring-color: var(--accent-primary);
+}
+
+[data-theme="charcoal-sand"] .ring-offset-2 {
+  --tw-ring-offset-color: var(--bg-elevated);
+}
+
